@@ -2,6 +2,7 @@
 
 ### Posts
 <!-- BLOG-POST-LIST:START -->
+- [層を 3 回通す 26B の MoE「Inkling 2 Mini」を DGX Spark で動かしてみた](https://dev.classmethod.jp/articles/dgx-spark-inkling-2-mini-first-touch/)
 - [NVIDIA Agentic AI Day Japan 2026 で LLM ルーティングについて登壇しました](https://dev.classmethod.jp/articles/nvidia-agentic-ai-day-japan-2026-llm-routing-talk/)
 - [NVIDIA が配る Agent Skills の使い方と探し方を整理してみた](https://dev.classmethod.jp/articles/nvidia-agent-skills-catalog-claude-code/)
 - [4GB の会話モデル「Nemotron 3.5 Bolt E4B」を DGX Spark で動かしてみた](https://dev.classmethod.jp/articles/dgx-spark-nemotron-3-5-bolt-e4b-4gb-first-touch/)
@@ -11,7 +12,6 @@
 - [生成しない拡散モデル Nemotron Deciffusion 8B を DGX Spark で試してみた](https://dev.classmethod.jp/articles/nemotron-deciffusion-8b-decision-model-dgx-spark/)
 - [Qwik 2.0 RC で何が変わったのか、HTML コメントまで削った設計のこだわりを読んでみた](https://dev.classmethod.jp/articles/qwik-2-rc-changes/)
 - [生成しない決定モデル CLM を、Switchyard の判定役として DGX Spark で試してみた](https://dev.classmethod.jp/articles/clm-contrastive-language-model-switchyard-judge/)
-- [NVIDIA OpenShell 0.1.0 系で Pi の sub-agent を sandbox ごとに動かしてみた](https://dev.classmethod.jp/articles/openshell-0-1-0-pi-subagent-sandbox/)
 <!-- BLOG-POST-LIST:END -->
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=himorishige&show_icons=true&locale=en" alt="himorishige" /></p>
