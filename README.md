@@ -2,6 +2,8 @@
 
 ### Posts
 <!-- BLOG-POST-LIST:START -->
+- [NVIDIA Nemotron 3.5 Lightning を Red Teaming 向けに仕立てられるか試してみた](https://dev.classmethod.jp/articles/nemotron-lightning-small-red-teaming-web/)
+- [意思決定モデル NVIDIA Nemotron 3.5 Decision 8B を NVIDIA DGX Spark で試してみた](https://dev.classmethod.jp/articles/nemotron-3-5-decision-8b-dgx-spark/)
 - [Qwen4-35B-A3B を NVIDIA DGX Spark で動かして、思考の強さを 4 段階で比べてみた](https://dev.classmethod.jp/articles/dgx-spark-qwen4-35b-a3b-first-touch/)
 - [Amazon Ergo の構造を調べて、Bedrock で検証してみた](https://dev.classmethod.jp/articles/amazon-ergo-bedrock-first-touch/)
 - [vLLM の /v1/decisions は同じ質問に同じ確率を返すか NVIDIA DGX Spark で確かめてみた](https://dev.classmethod.jp/articles/dgx-spark-vllm-decisions-first-touch/)
@@ -10,8 +12,6 @@
 - [NVIDIA が配る Agent Skills の使い方と探し方を整理してみた](https://dev.classmethod.jp/articles/nvidia-agent-skills-catalog-claude-code/)
 - [4GB の会話モデル「Nemotron 3.5 Bolt E4B」を DGX Spark で動かしてみた](https://dev.classmethod.jp/articles/dgx-spark-nemotron-3-5-bolt-e4b-4gb-first-touch/)
 - [GTC Berlin 2026 の Jensen Huang 基調講演をまとめてみた](https://dev.classmethod.jp/articles/nvidia-gtc-berlin-2026-keynote-report/)
-- [画像も読める 120B の MoE「Nemotron 3.5 Super VL 120B-A12B」を DGX Spark で動かしてみた](https://dev.classmethod.jp/articles/dgx-spark-nemotron-3-5-super-vl-first-touch/)
-- [2 ビット量子化の MoE 「Nemotron 3.5 Bolt 74B-A9B」を DGX Spark で動かしてみた](https://dev.classmethod.jp/articles/dgx-spark-nemotron-3-5-bolt-74b-a9b-first-touch/)
 <!-- BLOG-POST-LIST:END -->
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=himorishige&show_icons=true&locale=en" alt="himorishige" /></p>
